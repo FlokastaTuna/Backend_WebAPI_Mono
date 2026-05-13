@@ -1,0 +1,12 @@
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\bin\Debug\net9.0\webAPI.ServiceDefaults.deps.json
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\bin\Debug\net9.0\webAPI.ServiceDefaults.dll
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\bin\Debug\net9.0\webAPI.ServiceDefaults.pdb
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.csproj.AssemblyReference.cache
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.AssemblyInfoInputs.cache
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.AssemblyInfo.cs
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.csproj.CoreCompileInputs.cache
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.dll
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\refint\webAPI.ServiceDefaults.dll
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\webAPI.ServiceDefaults.pdb
+E:\My Documents\Visual\Projekti\webAPI\webAPI.ServiceDefaults\obj\Debug\net9.0\ref\webAPI.ServiceDefaults.dll
