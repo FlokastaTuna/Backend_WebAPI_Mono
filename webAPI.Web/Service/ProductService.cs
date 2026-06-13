@@ -25,6 +25,7 @@ public class ProductService : IProductService
         bool? inStock)
     {
         var query = _context.Products
+            .AsNoTracking()
             .Include(p => p.Category)
             .AsQueryable();
 

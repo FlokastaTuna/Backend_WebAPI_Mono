@@ -3,12 +3,64 @@
   "WorkspaceRootPath": "E:\\My Documents\\Visual\\Projekti\\webAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\service\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\service\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\dtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\dtos\\productcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\models\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\models\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|e:\\my documents\\visual\\projekti\\webapi\\webapi.web\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8B90C5-A72B-38F0-1371-6631C61F8002}|webAPI.Web\\webAPI.Web.csproj|solutionrelative:webapi.web\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,24 +70,175 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "webAPI.Web\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "webAPI.Web\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T13:44:13.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Service\\CategoryService.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\CategoryService.cs",
+              "RelativeToolTip": "webAPI.Web\\Service\\CategoryService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:21:56.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Service\\ProductService.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\ProductService.cs",
+              "RelativeToolTip": "webAPI.Web\\Service\\ProductService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwFAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:57:18.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Controllers\\ProductsController.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "webAPI.Web\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwBoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:13:02.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "webAPI.Web\\Controllers\\CategoriesController.cs",
               "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Controllers\\CategoriesController.cs",
               "RelativeToolTip": "webAPI.Web\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAcwGgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-13T11:44:06.208Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\DTOs\\CategoryDto.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "webAPI.Web\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:12:11.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\DTOs\\CreateCategoryDto.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\CreateCategoryDto.cs",
+              "RelativeToolTip": "webAPI.Web\\DTOs\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:12:09.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Program.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Program.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Program.cs",
+              "RelativeToolTip": "webAPI.Web\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:15:21.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Service\\ICategoryService.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\ICategoryService.cs",
+              "RelativeToolTip": "webAPI.Web\\Service\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:21:43.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\DTOs\\ProductDto.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "webAPI.Web\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:13:07.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\IProductService.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Service\\IProductService.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Service\\IProductService.cs",
+              "RelativeToolTip": "webAPI.Web\\Service\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:57:16.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "webAPI.Web\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:02:30.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductCategoryDto.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\ProductCategoryDto.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\DTOs\\ProductCategoryDto.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\DTOs\\ProductCategoryDto.cs",
+              "RelativeToolTip": "webAPI.Web\\DTOs\\ProductCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T13:11:57.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "ProductCategory.cs",
               "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Models\\ProductCategory.cs",
               "RelativeDocumentMoniker": "webAPI.Web\\Models\\ProductCategory.cs",
@@ -43,8 +246,19 @@
               "RelativeToolTip": "webAPI.Web\\Models\\ProductCategory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T11:44:04.313Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-13T11:44:04.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "webAPI.Web\\Models\\Product.cs",
+              "ToolTip": "E:\\My Documents\\Visual\\Projekti\\webAPI\\webAPI.Web\\Models\\Product.cs",
+              "RelativeToolTip": "webAPI.Web\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:08:48.598Z"
             }
           ]
         }

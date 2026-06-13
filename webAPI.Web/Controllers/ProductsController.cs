@@ -41,7 +41,7 @@ public class ProductsController : ControllerBase
             StockQuantity = p.StockQuantity,
             IsActive = p.IsActive,
             CreatedAt = p.CreatedAt,
-            CategoryName = p.Category.Name
+            CategoryName = p.Category?.Name
         });
 
         return Ok(result);
@@ -64,13 +64,13 @@ public class ProductsController : ControllerBase
             StockQuantity = product.StockQuantity,
             IsActive = product.IsActive,
             CreatedAt = product.CreatedAt,
-            CategoryName = product.Category.Name
+            CategoryName = product.Category?.Name
         });
     }
 
     //POST/api/products
     [HttpPost]
-    public async Task<IActionResult> Create(CreateProductDto dto)
+    public async Task<IActionResult> Create(ProductCategoryDto dto)
     {
         var product = new Product
         {
@@ -84,11 +84,27 @@ public class ProductsController : ControllerBase
 
         var created = await _service.CreateAsync(product);
 
+        var created_f = await _service.GetByIdAsync(created.Id);
+        if (created_f == null)
+            return NotFound();
+
+        var result = new ProductDto
+        {
+            Id = created_f.Id,
+            Name = created_f.Name,
+            Price = created_f.Price,
+            StockQuantity = created_f.StockQuantity,
+            IsActive = created_f.IsActive,
+            CreatedAt = created_f.CreatedAt,
+            CategoryName = created_f.Category?.Name
+        };
+
         return CreatedAtAction(
             nameof(GetById),
-            new { id = created.Id },
-            created.Id);
+            new { id = created_f.Id },
+            result);
     }
+  
 
     //PUT/api/products/{id}
     [HttpPut("{id}")]

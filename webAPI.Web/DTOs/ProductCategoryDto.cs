@@ -2,7 +2,7 @@
 
 namespace webAPI.Web.DTOs;
 
-public class CreateProductDto
+public class ProductCategoryDto
 {
     [Required]
     public int CategoryId { get; set; }

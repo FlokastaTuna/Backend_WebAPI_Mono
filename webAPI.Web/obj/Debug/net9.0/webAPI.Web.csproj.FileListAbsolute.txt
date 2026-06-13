@@ -247,3 +247,4 @@ E:\My Documents\Visual\Projekti\webAPI\webAPI.Web\obj\Debug\net9.0\refint\webAPI
 E:\My Documents\Visual\Projekti\webAPI\webAPI.Web\obj\Debug\net9.0\webAPI.Web.pdb
 E:\My Documents\Visual\Projekti\webAPI\webAPI.Web\obj\Debug\net9.0\webAPI.Web.genruntimeconfig.cache
 E:\My Documents\Visual\Projekti\webAPI\webAPI.Web\obj\Debug\net9.0\ref\webAPI.Web.dll
+E:\My Documents\Visual\Projekti\webAPI\webAPI.Web\obj\Debug\net9.0\webAPI.Web.sourcelink.json

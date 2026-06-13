@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using webAPI.Web.Data;
 using webAPI.Web.DTOs;
 using webAPI.Web.Models;
+using webAPI.Web.Service;
 
 namespace webAPI.Web.Controllers;
 
@@ -10,27 +11,24 @@ namespace webAPI.Web.Controllers;
 [Route("api/categories")]
 public class CategoriesController : ControllerBase
 {
-    private readonly AppDbContext _context;
+    private readonly ICategoryService _categoryService;
 
-    public CategoriesController(AppDbContext context)
+    public CategoriesController(ICategoryService categoryService)
     {
-        _context = context;
+        _categoryService = categoryService;
     }
 
     //GET/api/categories
     [HttpGet]
-    public async Task<IActionResult> GetAll()
+    public async Task<IActionResult> GetAll(
+        int page = 1,
+        int pageSize = 10,
+        string? sortBy = "name",
+        bool ascending = true,
+        string? name = null)
     {
-        var categories = await _context.ProductCategories
-            .AsNoTracking()
-            .ToListAsync();
-
-        var result = categories.Select(c => new CategoryDto
-        {
-            Id = c.Id,
-            Name = c.Name,
-            Description = c.Description
-        });
+        var result = await _categoryService.GetAllAsync(
+            page, pageSize, sortBy, ascending, name);
 
         return Ok(result);
     }
@@ -39,73 +37,38 @@ public class CategoriesController : ControllerBase
     [HttpGet("{id}")]
     public async Task<IActionResult> GetById(int id)
     {
-        var category = await _context.ProductCategories
-            .AsNoTracking()
-            .FirstOrDefaultAsync(c => c.Id == id);
+        var category = await _categoryService.GetByIdAsync(id);
 
         if (category == null)
             return NotFound();
 
-        return Ok(new CategoryDto
-        {
-            Id = category.Id,
-            Name = category.Name,
-            Description = category.Description
-        });
+        return Ok(category);
     }
 
     //POST/api/categories
     [HttpPost]
     public async Task<IActionResult> Create(CreateCategoryDto dto)
     {
-        var category = new ProductCategory
-        {
-            Name = dto.Name,
-            Description = dto.Description
-        };
+        var result = await _categoryService.CreateAsync(dto);
 
-        _context.ProductCategories.Add(category);
-        await _context.SaveChangesAsync();
-
-        var result = new CategoryDto
-        {
-            Id = category.Id,
-            Name = category.Name,
-            Description = category.Description
-        };
-
-        return CreatedAtAction(nameof(GetById), new { id = category.Id }, result);
+        return CreatedAtAction(nameof(GetById), new { id = result.Id }, result);
     }
 
     //PUT/api/categories/{id}
     [HttpPut("{id}")]
     public async Task<IActionResult> Update(int id, CreateCategoryDto dto)
     {
-        var category = await _context.ProductCategories.FindAsync(id);
+        var updated = await _categoryService.UpdateAsync(id, dto);
 
-        if (category == null)
-            return NotFound();
-
-        category.Name = dto.Name;
-        category.Description = dto.Description;
-
-        await _context.SaveChangesAsync();
-
-        return NoContent();
+        return updated ? NoContent() : NotFound();
     }
 
     //DELETE/api/categories/{id}
     [HttpDelete("{id}")]
     public async Task<IActionResult> Delete(int id)
     {
-        var category = await _context.ProductCategories.FindAsync(id);
+        var deleted = await _categoryService.DeleteAsync(id);
 
-        if (category == null)
-            return NotFound();
-
-        _context.ProductCategories.Remove(category);
-        await _context.SaveChangesAsync();
-
-        return NoContent();
+        return deleted ? NoContent() : NotFound();
     }
 }
